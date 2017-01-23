@@ -1,5 +1,3 @@
-# Tutorial
-
 The following tutorial shows how to use hadoop-benchmark on single machine (local laptop) using VirtualBox on OSX and Linux.
 Options for other platforms are available, by changing the driver used by the docker-machine (cf. below).
 
