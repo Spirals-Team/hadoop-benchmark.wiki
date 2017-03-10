@@ -690,10 +690,10 @@ The screencast is available on [asciicast](https://asciinema.org/a/781v8g53d6kj0
   <table>
   <tr>
   <td>
-  ![](https://www.evernote.com/shard/s15/sh/a9c3aefc-12d9-4a1a-8117-aa0e278a12c7/73d04f06250a53b4/res/627e58e9-1204-4189-a808-332ac7cfc04b/skitch.png?resizeSmall&width=832)
+  <img style="float:center" src="https://www.evernote.com/shard/s15/sh/a9c3aefc-12d9-4a1a-8117-aa0e278a12c7/73d04f06250a53b4/res/627e58e9-1204-4189-a808-332ac7cfc04b/skitch.png?resizeSmall&width=832" />
   </td>
   <td>
-  ![](https://www.evernote.com/shard/s15/sh/16e3bbb8-f15d-4a5f-b667-98a2759d7703/6b65ef6d5dfbbefa/res/c948c1ac-0234-41bb-a23b-6a0ecff65a0f/skitch.png?resizeSmall&width=832)
+  <img style="float:center" src="https://www.evernote.com/shard/s15/sh/16e3bbb8-f15d-4a5f-b667-98a2759d7703/6b65ef6d5dfbbefa/res/c948c1ac-0234-41bb-a23b-6a0ecff65a0f/skitch.png?resizeSmall&width=832" />
   </td>
   </tr>
   <tr>
@@ -879,10 +879,10 @@ The screencast is available on [asciicast](https://asciinema.org/a/1x5gq0smhczn0
   <table>
   <tr>
   <td>
-  ![](https://www.evernote.com/shard/s15/sh/357bdb9e-65b0-4f2f-b692-1783b3511eca/60a2c3e8b44619a9/res/056f2054-1021-4194-b658-8a13b9361b89/skitch.png?resizeSmall&width=832)
+  <img style="float:center" src="https://www.evernote.com/shard/s15/sh/357bdb9e-65b0-4f2f-b692-1783b3511eca/60a2c3e8b44619a9/res/056f2054-1021-4194-b658-8a13b9361b89/skitch.png?resizeSmall&width=832" />
   </td>
   <td>
-  ![](https://www.evernote.com/shard/s15/sh/14506609-4dca-43a4-8fe4-3ae99484de1a/33f6a4cf1dbf636d/res/9c1aa313-3ddf-4422-b436-7d1d06cc3be4/skitch.png?resizeSmall&width=832)
+  <img style="float:center" src="https://www.evernote.com/shard/s15/sh/14506609-4dca-43a4-8fe4-3ae99484de1a/33f6a4cf1dbf636d/res/9c1aa313-3ddf-4422-b436-7d1d06cc3be4/skitch.png?resizeSmall&width=832" />
   </td>
   </tr>
   <tr>
